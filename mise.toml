@@ -1,0 +1,4 @@
+[tools]
+go = "1.27"
+goreleaser = "2.20"
+"go:golang.org/x/tools/gopls" = "0.25"
