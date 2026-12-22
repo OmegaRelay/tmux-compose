@@ -399,6 +399,8 @@ func getDefaultComposeFile() (string, error) {
 	files := []string{
 		"tmux-compose.yml",
 		"tmux-compose.yaml",
+		".tmux-compose.yml",
+		".tmux-compose.yaml",
 	}
 
 	var localConfigDir, systemConfigDir string
